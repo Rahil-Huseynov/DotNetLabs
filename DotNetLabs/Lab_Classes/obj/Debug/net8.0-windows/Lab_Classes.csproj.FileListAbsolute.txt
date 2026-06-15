@@ -1,0 +1,14 @@
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/bin/Debug/net8.0-windows/Lab_Classes
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/bin/Debug/net8.0-windows/Lab_Classes.deps.json
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/bin/Debug/net8.0-windows/Lab_Classes.runtimeconfig.json
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/bin/Debug/net8.0-windows/Lab_Classes.dll
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/bin/Debug/net8.0-windows/Lab_Classes.pdb
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.GeneratedMSBuildEditorConfig.editorconfig
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.AssemblyInfoInputs.cache
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.AssemblyInfo.cs
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.csproj.CoreCompileInputs.cache
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.dll
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/refint/Lab_Classes.dll
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.pdb
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/Lab_Classes.genruntimeconfig.cache
+/vercel/share/v0-project/DotNetLabs/Lab_Classes/obj/Debug/net8.0-windows/ref/Lab_Classes.dll
